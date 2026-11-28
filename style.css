@@ -1,0 +1,23 @@
+body {
+    margin: 0;
+    padding: 0;
+    color: rgba(255, 255, 255, 0.87);
+    background-color: #0f0f0f;
+}
+
+#app {
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Defensive pixel-art rendering on the canvas. Phaser sets this automatically
+   when pixelArt:true is in the game config, but this covers Safari edge cases
+   and any future canvas-replacement (e.g. compositing layers). */
+#game-container canvas {
+    image-rendering: pixelated;
+    image-rendering: crisp-edges;
+}
